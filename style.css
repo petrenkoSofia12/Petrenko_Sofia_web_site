@@ -1,0 +1,87 @@
+:root{
+  --bg1:#fff4b8;   /* light yellow */
+  --bg2:#ffe066;   /* warm yellow */
+  --bg3:#ffd000;   /* accent */
+  --ink:#1b1b1b;
+  --muted:#444;
+  --card:#ffffff;
+  --line:#f2d15a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(900px 520px at 10% 10%, rgba(255,224,102,.75), transparent 60%),
+    radial-gradient(900px 520px at 90% 20%, rgba(255,208,0,.35), transparent 62%),
+    radial-gradient(900px 620px at 50% 95%, rgba(255,244,184,.85), transparent 62%),
+    linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 45%, #fff 100%);
+  min-height:100vh;
+}
+.container{max-width:1020px;margin:0 auto;padding:28px 16px 56px}
+.header{
+  background: linear-gradient(135deg, rgba(255,255,255,.92), rgba(255,255,255,.82));
+  border:2px solid var(--line);
+  border-radius:22px;
+  padding:22px;
+  box-shadow: 0 14px 42px rgba(0,0,0,.12);
+}
+.brand{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+h1{margin:0;font-size:34px;letter-spacing:.2px}
+.subtitle{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.4}
+.badge{
+  display:inline-block;
+  padding:8px 10px;
+  border-radius:999px;
+  background: linear-gradient(135deg, var(--bg2), var(--bg3));
+  border:1px solid rgba(0,0,0,.08);
+  color:#111;
+  font-size:12px;
+  font-weight:700;
+}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.nav a{
+  text-decoration:none;
+  color:#111;
+  background: linear-gradient(135deg, #fff, rgba(255,224,102,.9));
+  padding:10px 14px;
+  border-radius:999px;
+  font-weight:800;
+  border:1px solid rgba(0,0,0,.10);
+  box-shadow: 0 8px 18px rgba(0,0,0,.10);
+}
+.nav a.active{
+  outline: 3px solid rgba(255,208,0,.55);
+}
+.grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;margin-top:16px}
+@media (max-width: 900px){.grid{grid-template-columns:1fr} h1{font-size:30px}}
+.card{
+  background: var(--card);
+  border-radius:18px;
+  padding:18px;
+  border:1px solid rgba(0,0,0,.10);
+  box-shadow: 0 14px 36px rgba(0,0,0,.10);
+}
+.card h2{margin:0 0 10px;font-size:20px}
+.card h3{margin:16px 0 8px;font-size:16px}
+p{margin:8px 0;line-height:1.65}
+ul,ol{margin:10px 0 0 18px}
+li{margin:6px 0;line-height:1.6}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.chip{
+  background: linear-gradient(135deg, var(--bg2), var(--bg3));
+  color:#111;
+  padding:10px 12px;
+  border-radius:14px;
+  font-weight:800;
+  border:1px solid rgba(0,0,0,.10);
+}
+.footer{
+  margin-top:18px;
+  color:#111;
+  font-size:13px;
+  text-align:center;
+}
+a.link{color:#0a58ff;text-decoration:none;font-weight:800}
+a.link:hover{text-decoration:underline}
